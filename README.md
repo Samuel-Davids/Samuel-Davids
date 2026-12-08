@@ -10,8 +10,11 @@ Right now I'm studying for the **Microsoft SC-300 (Identity and Access Administr
 
 ## Skills and Tools
 **Identity:** Active Directory, Entra ID, Conditional Access, MFA, Group Policy, PAM Express
+
 **Security:** Darktrace, Firewall management, MITRE ATT&CK
+
 **Endpoint and IT:** Intune, Windows 10/11 deployment, M365 administration
+
 **Compliance:** HIPAA, NIST CSF
 
 ## Projects
