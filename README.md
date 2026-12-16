@@ -21,7 +21,6 @@ Right now I'm studying for the **Microsoft SC-300 (Identity and Access Administr
 | Project | What it covers |
 |---|---|
 | [Active Directory Password Spray Lab](https://github.com/Samuel-Davids/ad-password-spray-lab) | Simulated a password spray attack against a home AD lab and built detections for it |
-| [Entra ID IAM Lab](https://github.com/Samuel-Davids/entra-iam-lab) | Hands on SC-300 work: Conditional Access, PIM, SSO and more (in progress) |
 
 ## Experience
 - **Network Services Intern**, KCC Companies: Triage 5+ Darktrace alerts daily and support firewall management across client networks
